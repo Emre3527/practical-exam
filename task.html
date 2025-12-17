@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Task Detail</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a href="index.html">⬅ Back</a>
+
+<h2 id="taskTitle"></h2>
+<p id="taskDesc"></p>
+
+<!-- ARRAY DISPLAY (Task 13–14) -->
+<div id="arraySection" style="display:none;">
+  <p><strong>Current Array:</strong></p>
+  <div id="arrayDisplay"></div>
+</div>
+
+<!-- DEFAULT INPUT -->
+<input id="taskInput" placeholder="Enter input">
+
+<!-- ARITHMETIC INPUTS (Task 15–18) -->
+<div id="arithmeticSection" style="display:none;">
+  <input type="number" id="num1" placeholder="First number">
+  <input type="number" id="num2" placeholder="Second number">
+  <select id="operation">
+    <option value="add">Addition (+)</option>
+    <option value="sub">Subtraction (-)</option>
+    <option value="mul">Multiplication (*)</option>
+    <option value="div">Division (/)</option>
+  </select>
+</div>
+
+<!-- SIGNUP FORM (Task 24) -->
+<form id="signupForm" style="display:none;">
+  <input type="text" id="signupName" placeholder="Name">
+  <input type="email" id="signupEmail" placeholder="Email">
+  <input type="password" id="signupPassword" placeholder="Password">
+  <button type="button" onclick="submitForm()">Submit</button>
+  <button type="reset" onclick="resetForm()">Reset</button>
+</form>
+
+<!-- MULTI FIELD FORM (Task 26) -->
+<form id="countForm" style="display:none;">
+  <input type="text" id="cName" placeholder="Name">
+  <input type="email" id="cEmail" placeholder="Email">
+  <input type="text" id="cCity" placeholder="City">
+  <input type="text" id="cPhone" placeholder="Phone">
+  <button type="button" onclick="countFields()">Count Filled Fields</button>
+</form>
+
+<!-- PERSON FORM (Task 27) -->
+<form id="personForm" style="display:none;">
+  <input type="text" id="pName" placeholder="Name">
+  <input type="number" id="pAge" placeholder="Age">
+  <input type="text" id="pCity" placeholder="City">
+  <button type="button" onclick="createPerson()">Create Person</button>
+</form>
+
+<button onclick="runTask()">Run Task</button>
+
+<div id="taskOutput"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
